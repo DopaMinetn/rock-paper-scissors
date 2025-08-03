@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="project1.css">
+
+</head>
+<body>
+  <p class="titre">Rock Paper Scissors</p>
+
+  <input placeholder="ach samek rabi" class="name"  onkeydown="console.log(event.key);
+  if(event.key === 'Enter'){
+    state_name();} ">
+
+  <p class="greetings"></p>
+
+  <div id="zahra" class="zahra" style="display: none;">
+    <img src="img/hello.png" alt="Battle outcome" class="hello">
+  </div>
+
+  
+  <button onclick="play('rock')"><img src="img/rock-emoji.png" class="move-icon"></button>
+  
+  <button onclick="play('paper')"><img src="img/paper emoji.png" class="move-icon"></button>
+  <button onclick="play('scissors')"><img src="img/scissors-emoji.png" class="move-icon"></button>
+  <p class="js-result"></p>
+  <p class="moves"></p>
+
+  <div id="battleImageContainer" class="battle-image" style="display: none;">
+  <img src="" alt="Battle outcome" class="battle-img">
+  </div>
+
+
+  <p id="scoreDisplay" class="scoreDisplay"></p>
+  
+  <button onclick="reset()">Reset score</button>
+
+
+  
+  <script src="project1.js">
+  
+  </script>
+</body>
+</html>
